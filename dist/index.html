@@ -6,52 +6,36 @@
     <meta name="description" content="A quick launchpad for Hudson's favorite games." />
     <title>Hudson's Games</title>
     <style>
-      :root { --navy:#11243e; --blue:#2d72da; --sky:#dcebff; --gold:#ffca4b; --paper:#f7fbff; --ink:#17243a; }
+      :root { --black:#050505; --white:#fff; --gray:#b9b9b9; }
       * { box-sizing:border-box; }
       html { scroll-behavior:smooth; }
-      body { margin:0; font-family:Inter, ui-rounded, system-ui, sans-serif; color:var(--ink); background:var(--paper); }
-      .nav { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; padding:1rem max(5vw,1.5rem); background:rgba(247,251,255,.94); backdrop-filter:blur(12px); border-bottom:1px solid #d8e5f5; }
-      .brand { color:var(--navy); font-weight:900; font-size:1.25rem; text-decoration:none; letter-spacing:-.04em; }
-      .nav-links { display:flex; gap:.35rem; }
-      .nav-links a { color:var(--navy); text-decoration:none; font-weight:750; padding:.55rem .8rem; border-radius:99px; }
-      .nav-links a:hover, .nav-links a:focus-visible { color:white; background:var(--blue); outline:none; }
-      main { max-width:1120px; margin:auto; padding:0 5vw 4rem; }
-      .hero { min-height:46vh; display:grid; align-content:center; padding:4.5rem 0 3.5rem; background:radial-gradient(circle at 92% 15%, var(--gold) 0 4rem, transparent 4.1rem), radial-gradient(circle at 77% 70%, #a8d4ff 0 7rem, transparent 7.1rem); }
-      .eyebrow { color:var(--blue); font-size:.8rem; font-weight:900; letter-spacing:.12em; text-transform:uppercase; }
-      h1 { margin:.45rem 0 1rem; max-width:700px; color:var(--navy); font-size:clamp(2.75rem,7vw,5.7rem); line-height:.94; letter-spacing:-.07em; }
-      .hero p { max-width:530px; margin:0; font-size:1.15rem; line-height:1.6; }
-      section { padding:3.5rem 0 1rem; scroll-margin-top:4.5rem; }
-      .section-head { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; }
-      h2 { margin:0; color:var(--navy); font-size:clamp(2rem,4vw,3rem); letter-spacing:-.05em; }
-      .section-head p { margin:0; max-width:450px; line-height:1.5; }
-      .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
-      .card { min-height:178px; display:flex; flex-direction:column; justify-content:space-between; padding:1.35rem; color:var(--navy); text-decoration:none; background:white; border:1px solid #d8e5f5; border-radius:1.15rem; box-shadow:0 8px 20px rgba(30,72,120,.07); transition:transform .18s ease, box-shadow .18s ease; }
-      .card:hover, .card:focus-visible { transform:translateY(-4px); box-shadow:0 14px 25px rgba(30,72,120,.14); outline:3px solid #9cc7ff; }
-      .icon { display:grid; place-items:center; width:3.25rem; height:3.25rem; overflow:hidden; border-radius:.85rem; font-size:1.45rem; background:var(--sky); }
-      .icon img { width:100%; height:100%; object-fit:contain; }
-      .games .card { background:var(--navy); color:white; border-color:var(--navy); }
-      .games .icon { background:#234d7f; }
-      h3 { margin:1.4rem 0 .25rem; font-size:1.1rem; }
-      .card small { font-size:.9rem; line-height:1.4; opacity:.75; }
-      footer { margin-top:4rem; padding:2rem 0; border-top:1px solid #d8e5f5; color:#50647b; font-size:.95rem; }
-      @media (max-width:720px) { .grid { grid-template-columns:1fr; } .section-head { display:block; } .section-head p { margin-top:.55rem; } }
+      body { margin:0; min-height:100vh; font-family:Inter, ui-rounded, system-ui, sans-serif; color:var(--white); background:var(--black); }
+      .nav { padding:1rem max(5vw,1.5rem); border-bottom:1px solid #3b3b3b; }
+      .brand { color:var(--white); font-weight:900; font-size:1.25rem; text-decoration:none; letter-spacing:-.04em; }
+      main { max-width:980px; margin:auto; padding:5vw; }
+      section { scroll-margin-top:4.5rem; }
+      .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.25rem; }
+      .card { display:grid; place-items:center; aspect-ratio:1; overflow:hidden; border:1px solid #555; border-radius:1rem; background:#111; transition:transform .18s ease, border-color .18s ease; }
+      .card:hover, .card:focus-visible { transform:translateY(-5px); border-color:var(--white); outline:3px solid var(--white); outline-offset:3px; }
+      .icon { display:grid; place-items:center; width:100%; height:100%; padding:1.25rem; }
+      .icon img { width:100%; height:100%; object-fit:contain; filter:grayscale(1) contrast(1.2); }
+      .card:last-child .icon { padding:0; }
+      .card:last-child .icon img { object-fit:cover; }
+      @media (max-width:600px) { .grid { grid-template-columns:1fr; } .card { aspect-ratio:16/9; } }
     </style>
   </head>
   <body>
     <nav class="nav" aria-label="Main navigation">
       <a class="brand" href="#games">Hudson's Games</a>
-      <div class="nav-links"><a href="#games">Games</a></div>
     </nav>
     <main id="top">
-      <section id="games" class="games" aria-labelledby="games-title">
-        <div class="section-head"><h2 id="games-title">Games</h2><p>Brain breaks that make the downtime count.</p></div>
+      <section id="games" aria-label="Games">
         <div class="grid">
-          <a class="card" href="https://www.minecraft.net" target="_blank" rel="noreferrer"><span class="icon"><img src="https://pngimg.com/uploads/minecraft/minecraft_PNG81.png" alt="Minecraft logo" /></span><div><h3>Minecraft</h3><small>Build, explore, and create</small></div></a>
-          <a class="card" href="https://www.robtopgames.com" target="_blank" rel="noreferrer"><span class="icon"><img src="https://www.clipartmax.com/png/middle/172-1722894_net-75c7-f-2015-070-4-b-geometry-dash-by-pooterman-d8lbon2.png" alt="Geometry Dash icon" /></span><div><h3>Geometry Dash</h3><small>Jump to the rhythm</small></div></a>
-          <a class="card" href="https://kodub.itch.io/polytrack" target="_blank" rel="noreferrer"><span class="icon"><img src="polytrack.png" alt="PolyTrack racing gameplay" /></span><div><h3>PolyTrack</h3><small>Race against the clock</small></div></a>
+          <a class="card" href="https://www.minecraft.net" target="_blank" rel="noreferrer" aria-label="Play Minecraft"><span class="icon"><img src="https://pngimg.com/uploads/minecraft/minecraft_PNG81.png" alt="" /></span></a>
+          <a class="card" href="https://www.robtopgames.com" target="_blank" rel="noreferrer" aria-label="Play Geometry Dash"><span class="icon"><img src="https://www.clipartmax.com/png/middle/172-1722894_net-75c7-f-2015-070-4-b-geometry-dash-by-pooterman-d8lbon2.png" alt="" /></span></a>
+          <a class="card" href="https://kodub.itch.io/polytrack" target="_blank" rel="noreferrer" aria-label="Play PolyTrack"><span class="icon"><img src="polytrack.png" alt="" /></span></a>
         </div>
       </section>
-      <footer>Hudson's Games · Pick a game and play.</footer>
     </main>
   </body>
 </html>
