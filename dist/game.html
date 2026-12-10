@@ -33,7 +33,7 @@
     const games={
       'minecraft':{title:'Minecraft Classic',url:'https://classic.minecraft.net/'},
       'geometry-dash':{title:'Geometry Dash',url:'https://geometrydash.com/game/'},
-      'polytrack':{title:'PolyTrack',url:'https://games.crazygames.com/en_US/polytrack/index.html'}
+      'polytrack':{title:'PolyTrack',url:'https://chezburgar.github.io/polytrack/'}
     };
     const game=games[new URLSearchParams(location.search).get('game')]||games.minecraft;
     document.title=game.title+" · Hudson's Games";
