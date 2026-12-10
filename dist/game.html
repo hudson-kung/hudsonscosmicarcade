@@ -17,8 +17,7 @@
     .bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem; color:white; background:#111; }
     h1 { margin:0; font-size:1.25rem; }
     .actions { display:flex; gap:.5rem; }
-    button, .launch { border:0; border-radius:.55rem; padding:.65rem .8rem; color:#111; background:#fff; font:inherit; font-weight:750; text-decoration:none; cursor:pointer; }
-    .notice { margin:1rem 0 0; color:#555; line-height:1.45; }
+    button { border:0; border-radius:.55rem; padding:.65rem .8rem; color:#111; background:#fff; font:inherit; font-weight:750; cursor:pointer; }
     @media (max-width:600px) { main { padding:0; } .player { border-radius:0; } .bar { padding:.8rem; } h1 { font-size:1rem; } }
   </style>
 </head>
@@ -27,21 +26,19 @@
   <main>
     <section class="player" id="player">
       <div class="screen"><iframe id="game-frame" title="Game screen" allowfullscreen></iframe></div>
-      <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><a id="launch" class="launch" target="_blank" rel="noreferrer">Open game</a><button id="fullscreen" type="button">Fullscreen</button></div></div>
+      <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><button id="fullscreen" type="button">Fullscreen</button></div></div>
     </section>
-    <p class="notice">If the game does not load in the screen, use “Open game” to play it in a new tab.</p>
   </main>
   <script>
     const games={
       'minecraft':{title:'Minecraft Classic',url:'https://classic.minecraft.net/'},
       'geometry-dash':{title:'Geometry Dash',url:'https://geometrydash.com/game/'},
-      'polytrack':{title:'PolyTrack',url:'https://www.kodub.com/apps/polytrack'}
+      'polytrack':{title:'PolyTrack',url:'https://games.crazygames.com/en_US/polytrack/index.html'}
     };
     const game=games[new URLSearchParams(location.search).get('game')]||games.minecraft;
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
     document.querySelector('#game-frame').src=game.url;
-    document.querySelector('#launch').href=game.url;
     document.querySelector('#fullscreen').onclick=()=>document.querySelector('#player').requestFullscreen?.();
   </script>
 </body>
