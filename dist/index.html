@@ -27,7 +27,8 @@
       .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
       .card { min-height:178px; display:flex; flex-direction:column; justify-content:space-between; padding:1.35rem; color:var(--navy); text-decoration:none; background:white; border:1px solid #d8e5f5; border-radius:1.15rem; box-shadow:0 8px 20px rgba(30,72,120,.07); transition:transform .18s ease, box-shadow .18s ease; }
       .card:hover, .card:focus-visible { transform:translateY(-4px); box-shadow:0 14px 25px rgba(30,72,120,.14); outline:3px solid #9cc7ff; }
-      .icon { display:grid; place-items:center; width:2.7rem; height:2.7rem; border-radius:.85rem; font-size:1.45rem; background:var(--sky); }
+      .icon { display:grid; place-items:center; width:3.25rem; height:3.25rem; overflow:hidden; border-radius:.85rem; font-size:1.45rem; background:var(--sky); }
+      .icon img { width:100%; height:100%; object-fit:contain; }
       .games .card { background:var(--navy); color:white; border-color:var(--navy); }
       .games .icon { background:#234d7f; }
       h3 { margin:1.4rem 0 .25rem; font-size:1.1rem; }
@@ -58,9 +59,9 @@
       <section id="games" class="games" aria-labelledby="games-title">
         <div class="section-head"><h2 id="games-title">Games</h2><p>Brain breaks that make the downtime count.</p></div>
         <div class="grid">
-          <a class="card" href="https://www.coolmathgames.com" target="_blank" rel="noreferrer"><span class="icon">🎮</span><div><h3>Coolmath Games</h3><small>Puzzles, strategy, and quick challenges</small></div></a>
-          <a class="card" href="https://www.chess.com/play/computer" target="_blank" rel="noreferrer"><span class="icon">♟️</span><div><h3>Chess</h3><small>Play a match against the computer</small></div></a>
-          <a class="card" href="https://www.nationalgeographic.com/games" target="_blank" rel="noreferrer"><span class="icon">🌎</span><div><h3>Nat Geo Games</h3><small>Explore and play</small></div></a>
+          <a class="card" href="https://www.minecraft.net" target="_blank" rel="noreferrer"><span class="icon"><img src="https://pngimg.com/uploads/minecraft/minecraft_PNG81.png" alt="Minecraft logo" /></span><div><h3>Minecraft</h3><small>Build, explore, and create</small></div></a>
+          <a class="card" href="https://www.robtopgames.com" target="_blank" rel="noreferrer"><span class="icon"><img src="https://www.clipartmax.com/png/middle/172-1722894_net-75c7-f-2015-070-4-b-geometry-dash-by-pooterman-d8lbon2.png" alt="Geometry Dash icon" /></span><div><h3>Geometry Dash</h3><small>Jump to the rhythm</small></div></a>
+          <a class="card" href="https://kodub.itch.io/polytrack" target="_blank" rel="noreferrer"><span class="icon"><img src="https://img.itch.zone/aW1nLzExNjQ1ODE4LnBuZw%3D%3D/original/OQ613U.png" alt="PolyTrack logo" /></span><div><h3>PolyTrack</h3><small>Race against the clock</small></div></a>
         </div>
       </section>
       <footer>Hudson's Hub · School first, game time second.</footer>
