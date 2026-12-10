@@ -33,9 +33,9 @@
   </main>
   <script>
     const games={
-      'minecraft':{title:'Minecraft',url:'https://www.minecraft.net'},
-      'geometry-dash':{title:'Geometry Dash',url:'https://www.robtopgames.com'},
-      'polytrack':{title:'PolyTrack',url:'https://kodub.itch.io/polytrack'}
+      'minecraft':{title:'Minecraft Classic',url:'https://classic.minecraft.net/'},
+      'geometry-dash':{title:'Geometry Dash',url:'https://geometrydash.com/game/'},
+      'polytrack':{title:'PolyTrack',url:'https://www.kodub.com/apps/polytrack'}
     };
     const game=games[new URLSearchParams(location.search).get('game')]||games.minecraft;
     document.title=game.title+" · Hudson's Games";
