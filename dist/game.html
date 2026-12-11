@@ -34,7 +34,7 @@
     <div class="game-layout">
       <section class="player" id="player">
         <div class="screen"><iframe id="game-frame" title="Game screen" allowfullscreen></iframe></div>
-        <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><button id="fullscreen" type="button">Fullscreen</button></div></div>
+        <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><button id="smallscreen" type="button">Small Screen</button><button id="fullscreen" type="button">Fullscreen</button></div></div>
       </section>
       <aside class="more" aria-label="Other games"><h2>Other Games</h2><div class="other-games" id="other-games"></div></aside>
     </div>
@@ -57,6 +57,7 @@
     document.querySelector('#game-title').textContent=game.title;
     document.querySelector('#game-frame').src=game.url;
     document.querySelector('#fullscreen').onclick=()=>document.querySelector('#player').requestFullscreen?.();
+    document.querySelector('#smallscreen').onclick=()=>document.exitFullscreen?.();
     document.querySelector('#other-games').innerHTML=gameCards.filter(card=>card.id!==selected).map(card=>`<a class="game-link" href="${card.href}" aria-label="Play ${card.title}"><img src="${card.image}" alt="${card.title}"></a>`).join('');
   </script>
 </body>
