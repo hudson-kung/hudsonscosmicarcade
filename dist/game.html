@@ -32,6 +32,7 @@
     .game-link { display:block; aspect-ratio:1; overflow:hidden; border-radius:.6rem; background:#111; }
     .game-link img { display:block; width:100%; height:100%; object-fit:cover; }
     .game-link.chess-piece { display:grid; place-items:center; color:#fff; font-size:4rem; line-height:1; }
+    .game-link.diep-piece { display:grid; place-items:center; background:#64c8e8; color:#fff; font-size:4rem; line-height:1; }
     @media (max-width:700px) { main { padding:.75rem; } .game-layout { grid-template-columns:1fr; } .more { margin-top:.15rem; } .other-games { grid-template-columns:repeat(3,1fr); } }
     @media (max-width:600px) { main { padding:0; } .player { border-radius:0; } .bar { padding:.8rem; } h1 { font-size:1rem; } .more { padding:.75rem; } }
   </style>
@@ -52,7 +53,8 @@
       'minecraft':{title:'DuckCraft',url:'https://www.onlinegames.io/duckcraft/'},
       'geometry-dash':{title:'Geometry Dash',url:'https://scratch.mit.edu/projects/142106986/embed'},
       'polytrack':{title:'PolyTrack Pro',url:'https://chezburgar.github.io/polytrack/'},
-      'chess':{title:'Chess vs Computer',url:'https://www.cardgamenook.com/embed/chess'}
+      'chess':{title:'Chess vs Computer',url:'https://www.cardgamenook.com/embed/chess'},
+      'diep':{title:'Diep.io',url:'https://diep.io/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -61,14 +63,15 @@
       {id:'geometry-dash',href:'game.html?game=geometry-dash',image:'geometry-dash.png',title:'Geometry Dash'},
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack.png',title:'PolyTrack'},
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack-pro.png',title:'PolyTrack Pro'},
-      {id:'chess',href:'game.html?game=chess',image:'chess.png',title:'Chess'}
+      {id:'chess',href:'game.html?game=chess',image:'chess.png',title:'Chess'},
+      {id:'diep',href:'game.html?game=diep',symbol:'◉',className:'diep-piece',title:'Diep.io'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
     document.querySelector('#game-frame').src=game.url;
     document.querySelector('#fullscreen').onclick=()=>document.querySelector('#player').requestFullscreen?.();
     document.querySelector('#smallscreen').onclick=()=>document.exitFullscreen?.();
-    document.querySelector('#other-games').innerHTML=gameCards.filter(card=>card.id!==selected).map(card=>card.symbol?`<a class="game-link chess-piece" href="${card.href}" aria-label="Play ${card.title}">${card.symbol}</a>`:`<a class="game-link" href="${card.href}" aria-label="Play ${card.title}"><img src="${card.image}" alt="${card.title}"></a>`).join('');
+    document.querySelector('#other-games').innerHTML=gameCards.filter(card=>card.id!==selected).map(card=>card.symbol?`<a class="game-link ${card.className||'chess-piece'}" href="${card.href}" aria-label="Play ${card.title}">${card.symbol}</a>`:`<a class="game-link" href="${card.href}" aria-label="Play ${card.title}"><img src="${card.image}" alt="${card.title}"></a>`).join('');
   </script>
 </body>
 </html>
