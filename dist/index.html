@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="A quick launchpad for Hudson's favorite games." />
-    <title>Hudson's Games</title>
+    <title>Cosmic Arcade</title>
     <style>
       :root { --black:#050505; --white:#fff; --gray:#b9b9b9; }
       * { box-sizing:border-box; }
@@ -15,7 +15,9 @@
       main { max-width:100%; margin:auto; padding:1rem .75rem; }
       section { scroll-margin-top:4.5rem; }
       .grid { display:flex; flex-wrap:wrap; align-items:flex-start; gap:0; }
-      .card { display:grid; flex:0 0 10rem; place-items:center; aspect-ratio:1; overflow:hidden; border:0; border-radius:.65rem; background:var(--white); transition:transform .18s ease; }
+      .card { display:grid; flex:0 0 7rem; place-items:center; aspect-ratio:1; overflow:hidden; border:0; border-radius:.65rem; background:var(--white); transition:transform .18s ease; }
+      .carousel { display:flex; gap:.5rem; overflow-x:auto; padding:.5rem 0 1rem; }
+      .carousel .card { flex-basis:8rem; }
       .card:hover, .card:focus-visible { transform:translateY(-5px); outline:0; }
       .icon { display:grid; place-items:center; width:100%; height:100%; padding:0; }
       .icon img { width:100%; height:100%; object-fit:cover; }
@@ -26,10 +28,11 @@
   </head>
   <body>
     <nav class="nav" aria-label="Main navigation">
-      <a class="brand" href="#games">Hudson's Games</a>
+      <a class="brand" href="#games">Cosmic Arcade</a>
     </nav>
     <main id="top">
-      <section id="games" aria-label="Games">
+      <section class="carousel" aria-label="Random games"><a class="card" href="game.html?game=run3"><span class="icon"><img src="run3.png" alt="Run 3"></span></a><a class="card" href="game.html?game=chess"><span class="icon"><img src="chess.png" alt="Chess"></span></a><a class="card" href="game.html?game=vex6"><span class="icon"><img src="vex6.png" alt="Vex 6"></span></a></section>
+      <section id="games" aria-label="Games" style="margin-top:3rem">
         <div class="grid">
           <a class="card" href="game.html?game=minecraft" aria-label="Play Minecraft"><span class="icon"><img src="minecraft.png" alt="" /></span></a>
           <a class="card" href="game.html?game=geometry-dash" aria-label="Play Geometry Dash"><span class="icon"><img src="geometry-dash.png" alt="" /></span></a>
@@ -41,6 +44,7 @@
           <a class="card" href="game.html?game=vex5" aria-label="Play Vex 5"><span class="icon"><img src="vex5.png" alt="" /></span></a>
           <a class="card" href="game.html?game=run3" aria-label="Play Run 3"><span class="icon"><img src="run3.png" alt="" /></span></a>
           <a class="card" href="game.html?game=melon" aria-label="Play Melon Playground"><span class="icon"><img src="melon.png" alt="" /></span></a>
+          <a class="card" href="game.html?game=capybara" aria-label="Play Capybara Clicker"><span class="icon"><img src="capybara.png" alt="" /></span></a>
         </div>
       </section>
     </main>
