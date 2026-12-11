@@ -19,6 +19,11 @@
     h1 { margin:0; font-size:1.25rem; }
     .actions { display:flex; gap:.5rem; }
     button { border:0; border-radius:.55rem; padding:.65rem .8rem; color:#111; background:#fff; font:inherit; font-weight:750; cursor:pointer; }
+    .icon-button { display:grid; width:2.45rem; height:2.45rem; padding:.5rem; place-items:center; }
+    .icon-button svg { width:100%; height:100%; fill:none; stroke:currentColor; stroke-linecap:round; stroke-linejoin:round; stroke-width:2; }
+    #player:fullscreen { width:100vw; height:100vh; display:flex; flex-direction:column; border-radius:0; }
+    #player:fullscreen .screen { flex:1 1 auto; aspect-ratio:auto; min-height:0; }
+    #player:fullscreen .bar { flex:0 0 auto; }
     .more { padding:.1rem 0; }
     .more h2 { margin:0 0:.55rem; font-size:.9rem; }
     .other-games { display:grid; gap:.55rem; }
@@ -34,7 +39,7 @@
     <div class="game-layout">
       <section class="player" id="player">
         <div class="screen"><iframe id="game-frame" title="Game screen" allowfullscreen></iframe></div>
-        <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><button id="smallscreen" type="button">Small Screen</button><button id="fullscreen" type="button">Fullscreen</button></div></div>
+        <div class="bar"><h1 id="game-title">Game</h1><div class="actions"><button id="smallscreen" class="icon-button" type="button" aria-label="Small screen" title="Small screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6H3M15 3v6h6M9 21v-6H3M15 21v-6h6"/></svg></button><button id="fullscreen" class="icon-button" type="button" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H3v6M15 3h6v6M9 21H3v-6M15 21h6v-6"/></svg></button></div></div>
       </section>
       <aside class="more" aria-label="Other games"><h2>Other Games</h2><div class="other-games" id="other-games"></div></aside>
     </div>
