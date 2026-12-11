@@ -54,7 +54,8 @@
       'geometry-dash':{title:'Geometry Dash',url:'https://scratch.mit.edu/projects/142106986/embed'},
       'polytrack':{title:'PolyTrack',url:'https://polytrack-labs.github.io/'},
       'chess':{title:'Chess vs Computer',url:'https://www.cardgamenook.com/embed/chess'},
-      'diep':{title:'Diep.io',url:'https://diep.io/'}
+      'diep':{title:'Diep.io',url:'https://diep.io/'},
+      'vex6':{title:'Vex 6',url:'https://www.miniplay.com/embed/vex-6'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -64,7 +65,8 @@
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack.png',title:'PolyTrack'},
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack-pro.png',title:'PolyTrack'},
       {id:'chess',href:'game.html?game=chess',image:'chess.png',title:'Chess'},
-      {id:'diep',href:'game.html?game=diep',image:'diep.png',title:'Diep.io'}
+      {id:'diep',href:'game.html?game=diep',image:'diep.png',title:'Diep.io'},
+      {id:'vex6',href:'game.html?game=vex6',image:'vex6.png',title:'Vex 6'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
