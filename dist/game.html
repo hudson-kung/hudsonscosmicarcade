@@ -58,6 +58,7 @@
       'vex6':{title:'Vex 6',url:'https://www.miniplay.com/embed/vex-6'}
       ,'vex5':{title:'Vex 5',url:'https://www.miniplay.com/embed/vex-5'}
       ,'run3':{title:'Run 3',url:'https://player03.com/run/3/beta/'}
+      ,'melon':{title:'Melon Playground',url:'https://melonsandbox.com/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -71,6 +72,7 @@
       {id:'vex6',href:'game.html?game=vex6',image:'vex6.png',title:'Vex 6'}
       ,{id:'vex5',href:'game.html?game=vex5',image:'vex5.png',title:'Vex 5'}
       ,{id:'run3',href:'game.html?game=run3',image:'run3.png',title:'Run 3'}
+      ,{id:'melon',href:'game.html?game=melon',image:'melon.png',title:'Melon Playground'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
