@@ -41,16 +41,16 @@
   </main>
   <script>
     const games={
-      'minecraft':{title:'Minecraft Classic',url:'https://classic.minecraft.net/'},
+      'minecraft':{title:'DuckCraft',url:'https://www.onlinegames.io/duckcraft/'},
       'geometry-dash':{title:'Geometry Dash',url:'https://scratch.mit.edu/projects/142106986/embed'},
       'polytrack':{title:'PolyTrack Pro',url:'https://chezburgar.github.io/polytrack/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
     const gameCards=[
-      {id:'minecraft',href:'game.html?game=minecraft',image:'minecraft.png',title:'Minecraft'},
+      {id:'minecraft',href:'https://www.onlinegames.io/duckcraft/',image:'minecraft.png',title:'DuckCraft'},
       {id:'geometry-dash',href:'game.html?game=geometry-dash',image:'geometry-dash.png',title:'Geometry Dash'},
-      {id:'polytrack-original',href:'https://www.kodub.com/apps/polytrack',image:'polytrack.png',title:'PolyTrack'},
+      {id:'polytrack-original',href:'https://thepolytrack.com/',image:'polytrack.png',title:'PolyTrack'},
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack-pro.png',title:'PolyTrack Pro'}
     ];
     document.title=game.title+" · Hudson's Games";
