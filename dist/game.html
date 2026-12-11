@@ -50,19 +50,19 @@
   </main>
   <script>
     const games={
-      'minecraft':{title:'DuckCraft',url:'https://www.onlinegames.io/duckcraft/'},
+      'minecraft':{title:'Minecraft',url:'https://eaglercraft.q13x.com/1.8.8_2/js/'},
       'geometry-dash':{title:'Geometry Dash',url:'https://scratch.mit.edu/projects/142106986/embed'},
-      'polytrack':{title:'PolyTrack Pro',url:'https://chezburgar.github.io/polytrack/'},
+      'polytrack':{title:'PolyTrack',url:'https://chezburgar.github.io/polytrack/'},
       'chess':{title:'Chess vs Computer',url:'https://www.cardgamenook.com/embed/chess'},
       'diep':{title:'Diep.io',url:'https://diep.io/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
     const gameCards=[
-      {id:'minecraft',href:'game.html?game=minecraft',image:'minecraft.png',title:'DuckCraft'},
+      {id:'minecraft',href:'game.html?game=minecraft',image:'minecraft.png',title:'Minecraft'},
       {id:'geometry-dash',href:'game.html?game=geometry-dash',image:'geometry-dash.png',title:'Geometry Dash'},
       {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack.png',title:'PolyTrack'},
-      {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack-pro.png',title:'PolyTrack Pro'},
+      {id:'polytrack',href:'game.html?game=polytrack',image:'polytrack-pro.png',title:'PolyTrack'},
       {id:'chess',href:'game.html?game=chess',image:'chess.png',title:'Chess'},
       {id:'diep',href:'game.html?game=diep',image:'diep.png',title:'Diep.io'}
     ];
