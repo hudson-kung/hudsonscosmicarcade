@@ -60,6 +60,7 @@
       ,'run3':{title:'Run 3',url:'https://player03.com/run/3/beta/'}
       ,'melon':{title:'Melon Playground',url:'https://melonsandbox.com/'}
       ,'capybara':{title:'Capybara Clicker',url:'https://capybara-game.com/'}
+      ,'krillion':{title:'Krillion',url:'https://www.miniplay.com/embed/krillion-io'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -75,6 +76,7 @@
       ,{id:'run3',href:'game.html?game=run3',image:'run3.png',title:'Run 3'}
       ,{id:'melon',href:'game.html?game=melon',image:'melon.png',title:'Melon Playground'}
       ,{id:'capybara',href:'game.html?game=capybara',image:'capybara.png',title:'Capybara Clicker'}
+      ,{id:'krillion',href:'game.html?game=krillion',image:'krillion.png',title:'Krillion'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
