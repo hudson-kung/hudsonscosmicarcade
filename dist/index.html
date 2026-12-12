@@ -14,7 +14,7 @@
       .brand { color:var(--black); font-weight:900; font-size:1.25rem; text-decoration:none; letter-spacing:-.04em; }
       main { max-width:100%; margin:auto; padding:1rem .75rem; }
       section { scroll-margin-top:4.5rem; }
-      .grid { display:grid; grid-template-columns:repeat(5,7rem); align-items:start; gap:0; }
+      .grid { display:grid; width:100%; grid-template-columns:repeat(5,minmax(0,1fr)); align-items:start; gap:0; }
       .card { display:grid; flex:0 0 7rem; place-items:center; aspect-ratio:1; overflow:hidden; border:0; border-radius:.65rem; background:var(--white); transition:transform .18s ease; }
       .carousel { display:flex; gap:.5rem; overflow-x:auto; padding:.5rem 0 1rem; }
       .carousel .card { flex-basis:8rem; }
