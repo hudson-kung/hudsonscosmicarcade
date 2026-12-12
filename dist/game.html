@@ -62,6 +62,7 @@
       ,'capybara':{title:'Capybara Clicker',url:'https://capybara-game.com/'}
       ,'krillion':{title:'Krillion',url:'https://www.miniplay.com/embed/krillion-io'}
       ,'smashkarts':{title:'Smash Karts',url:'https://smashkarts.io/'}
+      ,'stickmanhook':{title:'Stickman Hook',url:'https://escaping.work/game/stickman-hook/source/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -79,6 +80,7 @@
       ,{id:'capybara',href:'game.html?game=capybara',image:'capybara.png',title:'Capybara Clicker'}
       ,{id:'krillion',href:'game.html?game=krillion',image:'krillion.png',title:'Krillion'}
       ,{id:'smashkarts',href:'game.html?game=smashkarts',image:'smashkarts.png',title:'Smash Karts'}
+      ,{id:'stickmanhook',href:'game.html?game=stickmanhook',image:'stickman-hook.png',title:'Stickman Hook'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
