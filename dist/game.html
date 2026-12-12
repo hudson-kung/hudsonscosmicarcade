@@ -63,6 +63,7 @@
       ,'krillion':{title:'Krillion',url:'https://www.miniplay.com/embed/krillion-io'}
       ,'smashkarts':{title:'Smash Karts',url:'https://smashkarts.io/'}
       ,'stickmanhook':{title:'Stickman Hook',url:'https://escaping.work/game/stickman-hook/source/'}
+      ,'brutalio':{title:'Brutal.io',url:'https://brutal.io/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -81,6 +82,7 @@
       ,{id:'krillion',href:'game.html?game=krillion',image:'krillion.png',title:'Krillion'}
       ,{id:'smashkarts',href:'game.html?game=smashkarts',image:'smashkarts.png',title:'Smash Karts'}
       ,{id:'stickmanhook',href:'game.html?game=stickmanhook',image:'stickman-hook.png',title:'Stickman Hook'}
+      ,{id:'brutalio',href:'game.html?game=brutalio',image:'brutalio.png',title:'Brutal.io'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
