@@ -66,6 +66,7 @@
       ,'stickmanhook':{title:'Stickman Hook',url:'https://escaping.work/game/stickman-hook/source/'}
       ,'brutalio':{title:'Brutal.io',url:'https://brutal.io/'}
       ,'holeio':{title:'Hole.io',url:'https://holeio.com/'}
+      ,'powerline':{title:'Powerline.io',url:'https://powerline.io/'}
     };
     const selected=new URLSearchParams(location.search).get('game');
     const game=games[selected]||games.minecraft;
@@ -86,6 +87,7 @@
       ,{id:'stickmanhook',href:'game.html?game=stickmanhook',image:'stickman-hook.png',title:'Stickman Hook'}
       ,{id:'brutalio',href:'game.html?game=brutalio',image:'brutalio.png',title:'Brutal.io'}
       ,{id:'holeio',href:'game.html?game=holeio',image:'holeio.png',title:'Hole.io'}
+      ,{id:'powerline',href:'game.html?game=powerline',image:'powerline.png',title:'Powerline.io'}
     ];
     document.title=game.title+" · Hudson's Games";
     document.querySelector('#game-title').textContent=game.title;
